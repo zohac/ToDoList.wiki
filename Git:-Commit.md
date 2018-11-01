@@ -21,5 +21,6 @@ Voici la liste des scopes pris en charge :
 * update
 * entity
 * service
+* security
 * fixture
 * repository
